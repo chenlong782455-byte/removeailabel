@@ -1,19 +1,25 @@
 {
-  "title": "Removeailabel: Refund Policy",
-  "description": "Find out how to ask for a refund or stop a future subscription renewal.",
-  "h1": "Removeailabel Refund Policy",
-  "heroText": "Refund requests concern charges already made. To avoid a future charge, follow the [subscription cancellation terms](/terms/).",
+  "title": "Refund Policy — Removeailabel",
+  "description": "Refund Policy for Removeailabel: data practices, commitments, and how to reach the operator.",
+  "h1": "Refund Policy",
+  "heroText": "This page states the refund policy for Removeailabel. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "request",
-      "title": "Request a refund",
-      "body": "Use the [billing contact form](/contact/) with your receipt reference, charge date and reason for the request. Do not include full card details."
+      "id": "refund",
+      "title": "Refund",
+      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A subscription is billed in advance for the period you choose and renews until you cancel. You can cancel at any time from your account: no further charge is made, and what you paid for stays available until the end of the period already paid. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
     },
     {
-      "id": "delivery",
-      "title": "If we cannot deliver",
-      "body": "If we cannot provide the paid service you bought, we will refund the payment. This policy does not limit rights you have under applicable law."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "dateModified": "2026-12-24"
+  }
 }

@@ -1,5 +1,7 @@
 @import "tailwindcss";
 @import "./frame-theme.css";
+@import "@fontsource-variable/public-sans/index.css";
+@import "@fontsource-variable/chivo/index.css";
 
 /* This site's stylesheet. It is the site's own file: its engineer writes the
    look here (the :root colour, font, radius and motion values, the base
@@ -43,3 +45,18 @@
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
 }
+body.ss-page,body[class],html body{font-family:'Public Sans Variable',sans-serif}
+body :is(h1,h2,h3,.brand,.reading strong){font-family:'Chivo Variable',sans-serif;letter-spacing:-.035em}
+.skip:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.brand{display:inline-flex;gap:.5rem;align-items:center;font-size:1.25rem;font-weight:800;text-decoration:none}
+.ss-header nav a{font-weight:600;text-decoration:none}.ss-header [aria-current],.ss-header nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.ss-header-drawer{background:var(--surface);border-radius:var(--radius)}.ss-footer{background:var(--accent);color:white}.ss-footer a:hover{color:var(--background)}.ss-footer img{filter:brightness(0) invert(1)}.ss-footer-columns>div{display:grid;align-content:start;gap:.65rem;justify-items:start}
+button,summary,select,.ss-file,input[type=file]{cursor:pointer}.ss-tool .ss-file:focus-within{outline:3px solid var(--accent);outline-offset:4px}.ss-tool .ss-file:hover,.ss-tool .ss-file:active,.picker .ss-file{background:var(--accent);color:white}.picker .ss-file:hover{background:#002f39}.ss-tool .ss-file:active{background:#001e27;transform:translateY(2px)}.ss-file:has(:disabled){opacity:.6}
+.ss-tool .ss-drop[data-over]{background:#95ede3;border-style:solid}.ss-drop strong{font-size:1.25rem;overflow-wrap:anywhere;max-width:100%}.picker .ss-drop{min-height:clamp(17rem,35vh,23rem)}.chosen .ss-drop{min-height:0;padding:1rem}.local{text-align:center}.utilities{display:flex;justify-content:center;align-items:center;gap:1rem}.utilities button,a:not(.brand,.ss-primary){text-decoration:underline;text-underline-offset:.2em}.utilities button{min-height:44px;padding:0 .75rem;border-radius:10px}
+.ss-tool progress{width:100%;accent-color:var(--accent)}.report{display:grid;gap:.65rem;text-align:left;overflow-wrap:anywhere;animation:reveal .23s ease-out}.reading{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;background:var(--accent);color:white;border-radius:10px;padding:1rem 1.5rem}.reading>div{display:grid;align-content:center}.reading strong{font-size:1.6rem}.report dl>div{background:var(--surface-alt);padding:1rem}.report dl>div:nth-child(even){background:white}.report dt{font-weight:700}.report summary{padding:.6rem 0;font-weight:700}.report summary:hover{color:var(--line);text-decoration:underline}.report select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12'%3E%3Cpath d='M2 2L8 9L14 2' stroke='%23003e4d' stroke-width='2' fill='none'/%3E%3C/svg%3E") right 1rem center no-repeat;border:2px solid var(--line);display:block;width:100%;padding:.7rem 2rem .7rem .75rem;border-radius:10px}.report select:hover{border-color:var(--text);background-color:var(--surface-alt)}.report select:disabled{opacity:.65}.report p{max-width:82ch}.ss-tool [role=alert]{font-weight:600;text-align:center;color:#822240}
+@keyframes reveal{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.report{animation:none}}
+.sample{display:flex;gap:1.25rem;align-items:center;margin:2rem auto 0;max-width:44rem;text-align:left}.sample img{width:22%;height:auto;max-width:110px;border-radius:50%}.sample button{min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:4px;font-weight:700}.sample button:hover{color:#006050}.sample button:active{color:black;transform:translateY(2px)}.sample button:disabled{opacity:.65;cursor:wait}
+.pageTitle,.return{text-align:center;padding:clamp(2rem,5vw,4rem) 5%}.pageTitle h1{font-size:clamp(2.2rem,5vw,4.6rem);line-height:1.06;font-weight:800;text-wrap:balance}.pageTitle p{margin:1rem auto 0;max-width:65ch;text-wrap:balance}
+.policy,.contactGrid{width:min(92%,70rem);margin:auto;display:grid;grid-template-columns:1fr 2.5fr;gap:2rem;align-items:start}.policy nav,.contactGrid form{padding:clamp(1rem,3vw,2rem);background:var(--surface);border-radius:var(--radius);display:grid;gap:1rem}.policy nav a,.return a{display:inline-block;min-height:28px;text-decoration:underline}.contactGrid{grid-template-columns:1fr 1fr;margin-bottom:4rem}.contactGrid label{display:grid;gap:.5rem;font-weight:650}.contactGrid :is(input,textarea){border:2px solid var(--accent);border-radius:var(--radius-control);padding:.75rem;background:white;min-width:0;font:inherit;font-weight:400;width:100%}.contactGrid :is(input,textarea):hover{background:#dcfffa}.contactGrid :is(input,textarea):focus-visible{outline:3px solid var(--accent);outline-offset:3px}.contactGrid button:disabled{opacity:.65}.contactGrid form,.contactGrid label,.policy>div,.contactGrid>div{min-width:0}.inside p{overflow-wrap:anywhere}.inside p+p{margin-top:1em}
+@media(max-width:780px){.policy,.contactGrid{grid-template-columns:100%}}

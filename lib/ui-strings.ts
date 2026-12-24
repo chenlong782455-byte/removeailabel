@@ -17,6 +17,14 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
+  monthlyLabel:"Monthly",yearlyLabel:"Yearly",soonLabel:"Coming soon",
+  supportLink:"Contact Removeailabel", replyEmail:"Reply email", noteField:"Message", sendNote:"Send message", notePending:"Sending…", noteDone:"Message received. Thank you.", noteError:"Message not saved. Check your email and message and try again.",
+  skip:'Skip to content',menu:'Menu',credit:'Made with ShipSite.ai',faq:'Frequently asked questions',again:'Check another export',
+  earth:'Earth photographed from Apollo 17',exampleTitle:'Sample: earth.jpg',exampleOutput:'JPEG, 900 × 900. EXIF Artist: Apollo 17 crew, NASA. No Content Credentials found.',exampleAction:'Try this sample',earthLoadError:'Could not load the photo. Check your connection and try again.',tool:'AI Metadata Check' , drop:'Drop a photo or video here',formats:'JPEG, PNG, WebP, MP4 or MOV',choose:'Choose file',replace:'Change file',need:'Choose a file first',start:'Check my file',wait:'Reading file metadata',local:'Your file stays in this browser and is never modified.',
+  empty:'Choose a photo or video to start.', invalid:'Could not read this file. Try the original JPEG, PNG, WebP, MP4 or MOV export.',size:'This image exceeds the 128 MB local reading limit. Choose a smaller image.',multiple:'Drop one file at a time.',load:'The file reader could not load. Check your connection and try again.',
+  report:'File report',credentials:'Content Credentials',yes:'Found',no:'Not found',uncertain:'Not fully checked',fields:'Embedded fields',gaps:'Could not fully read:',none:'No supported text fields found.',caution:'Only supported markers are checked. This does not verify signatures or establish how the file was made.',
+  verify:'Where to verify a platform label',platform:'Platform',meta:'Instagram or Facebook',tiktok:'TikTok',youtube:'YouTube',metaHelp:'Open the published post or reel. Look near the byline or in the post menu for “AI info”.',tickHelp:'Open the published video and look near the description for an AI-generated label.',tubeHelp:'Expand the video description and look for a disclosure about altered or synthetic content.',outside:'A platform can add a label even when no AI metadata is found.',clear:'Clear file',feedback:'Send feedback',
+  sample:'Sample photo',try:'Try this file',undo:'Exit sample',sampleError:'Could not load the sample. Check your connection and try again.',
   // toolStart: "Start",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;

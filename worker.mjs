@@ -196,13 +196,16 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import {api} from './backend/api.mjs';
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
-    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    const response = new URL(request.url).pathname.startsWith('/api/')
+      ? await api(request,env).catch(()=>Response.json({ok:false,error:'temporarily_unavailable'},{status:503}))
+      : await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);

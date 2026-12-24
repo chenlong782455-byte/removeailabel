@@ -1,0 +1,1 @@
+export function Text({value}:{value?:string}){return <>{value?.split(/\n+/).map((p,i)=><p key={i}>{p.split(/(\[[^\]]+\]\([^)]+\))/g).map((v,j)=>{const m=v.match(/^\[([^\]]+)\]\(([^)]+)\)$/);return m?<a key={j} href={m[2]}>{m[1]}</a>:v})}</p>)}</>}

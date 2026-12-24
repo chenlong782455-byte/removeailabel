@@ -1,19 +1,25 @@
 {
-  "title": "Removeailabel: Cookie Policy",
-  "description": "Learn how browser storage relates to signing in and inspecting files.",
-  "h1": "Removeailabel Cookies",
-  "heroText": "This policy covers cookies and similar storage in your browser.",
+  "title": "Cookie Policy — Removeailabel",
+  "description": "Cookie Policy for Removeailabel: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Removeailabel. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "purpose",
-      "title": "Sign-in storage",
-      "body": "Cookies or similar storage may keep you signed in while you use account features. Your browser can clear that storage, which may sign you out."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "controls",
-      "title": "Browser settings",
-      "body": "Use your browser’s site settings to review or block storage. See the [privacy policy](/privacy/) for information submitted separately from browser storage."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-24"
+  }
 }
