@@ -52,11 +52,11 @@ export default function Inspector({t}:{t:UiStrings}){
  <strong>{file?.name||t.drop}</strong>{!file&&<span>{t.formats}</span>}
  </Dropzone></div>
  {error&&<p role="alert">{t[error]}</p>}
- <PrimaryAction aria-disabled={!file||busy} aria-busy={busy} type="submit" data-jtbd-action="inspect" data-tool-primary="true" data-tool-run="inspect">{busy?t.wait:file?t.start:t.need}</PrimaryAction>
+ {file&&<PrimaryAction aria-disabled={busy} aria-busy={busy} type="submit" data-jtbd-action="inspect" data-tool-primary="true" data-tool-run="inspect">{busy?t.wait:file?t.start:t.need}</PrimaryAction>}
  {busy&&<progress max={100} value={percent} aria-label={t.wait}/>}
  {!file&&<p className="local">{t.local}</p>}
  <div aria-live="polite" data-tool-output="inspect" data-state={busy?"working":error?"error":report?"success":"idle"}>{report&&<FileReport r={report} t={t}/>}</div>
  {file&&!busy&&<div className="utilities"><button type="button" onClick={()=>pick()}>{sample?t.undo:t.clear}</button>{report&&!sample&&<a href="/contact/">{t.feedback}</a>}</div>}
  </ToolFrame>
- <figure data-shipsite-sample="true" className="sample"><img width="100" height="100" src="/earth-thumb.webp" alt={t.earth}/><figcaption><strong>{t.exampleTitle}</strong>{!sample&&<p>{t.exampleOutput}</p>}<p data-shipsite-example-credit="true"><a href="https://commons.wikimedia.org/wiki/File:The_Blue_Marble_(remastered).jpg">{t.earthTitle}</a> {t.earthCredit}</p>{!file&&<button type="button" data-shipsite-example="true" disabled={loading} aria-busy={loading} onClick={example}>{loading?t.wait:t.exampleAction}</button>}{!file&&failed&&<p role="alert">{t.earthLoadError}</p>}</figcaption></figure></form>
+ <figure data-shipsite-sample="true" className="sample"><img width="100" height="100" src="/earth-thumb.webp" alt={t.earth}/><figcaption className="ss-stack">{sample?<strong>{t.exampleTitle}</strong>:<details><summary>{t.exampleTitle}</summary><p>{t.exampleOutput}</p></details>}<p data-shipsite-example-credit="true"><a href="https://commons.wikimedia.org/wiki/File:The_Blue_Marble_(remastered).jpg">{t.earthTitle}</a> {t.earthCredit}</p>{!file&&<button type="button" data-shipsite-example="true" disabled={loading} aria-busy={loading} onClick={example}>{loading?t.wait:t.exampleAction}</button>}{!file&&failed&&<p role="alert">{t.earthLoadError}</p>}</figcaption></figure></form>
 }
