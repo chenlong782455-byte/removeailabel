@@ -1,0 +1,16 @@
+{
+  "name": "Removeailabel",
+  "short_name": "Removeailabel",
+  "description": "Inspect image and video exports locally for embedded AI provenance and see what the report could not check.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#79e6dd",
+  "theme_color": "#79e6dd",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

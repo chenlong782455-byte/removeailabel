@@ -1,0 +1,19 @@
+{
+  "title": "Removeailabel: Refund Policy",
+  "description": "Find out how to ask for a refund or stop a future subscription renewal.",
+  "h1": "Removeailabel Refund Policy",
+  "heroText": "Refund requests concern charges already made. To avoid a future charge, follow the [subscription cancellation terms](/terms/).",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "request",
+      "title": "Request a refund",
+      "body": "Use the [billing contact form](/contact/) with your receipt reference, charge date and reason for the request. Do not include full card details."
+    },
+    {
+      "id": "delivery",
+      "title": "If we cannot deliver",
+      "body": "If we cannot provide the paid service you bought, we will refund the payment. This policy does not limit rights you have under applicable law."
+    }
+  ]
+}

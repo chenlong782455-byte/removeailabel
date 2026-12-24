@@ -1,0 +1,37 @@
+{
+  "title": "Removeailabel: Contact",
+  "description": "Contact Removeailabel about metadata results, feature requests, billing or privacy.",
+  "h1": "Contact Removeailabel",
+  "heroText": "Send a message through the form below. Include a reply address and leave out passwords, card details and private files.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "message",
+      "title": "What to include",
+      "body": "Give us enough context to understand your request without seeing your original media.",
+      "items": [
+        {
+          "title": "Unexpected result",
+          "body": "Include the file type, browser, field reported and what you expected to see."
+        },
+        {
+          "title": "Feature request",
+          "body": "Describe the export you work with and the review step you cannot complete."
+        },
+        {
+          "title": "Billing",
+          "body": "Include the purchase date and receipt reference."
+        },
+        {
+          "title": "Privacy",
+          "body": "Describe the information your request concerns. See the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "title": "Labels on published posts",
+      "body": "For a label dispute on a published post, contact the platform that displays it. We cannot change posts or decide appeals."
+    }
+  ]
+}

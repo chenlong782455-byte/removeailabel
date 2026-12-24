@@ -1,0 +1,19 @@
+{
+  "title": "Removeailabel: Terms of Use",
+  "description": "Read the terms for inspecting files and using a Removeailabel subscription.",
+  "h1": "Removeailabel Terms",
+  "heroText": "These terms apply when you inspect an export or purchase a plan.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "use",
+      "title": "Use of results",
+      "body": "Only inspect files you have permission to use. Do not treat a report as a determination of authorship or a guarantee that a platform will display or remove a label."
+    },
+    {
+      "id": "billing",
+      "title": "Subscription renewal",
+      "body": "Review the charge and renewal interval before buying. To avoid another charge, cancel before renewal. If you need help finding the cancellation option for your purchase, use the [billing contact form](/contact/)."
+    }
+  ]
+}

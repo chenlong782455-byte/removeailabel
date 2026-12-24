@@ -1,0 +1,19 @@
+{
+  "title": "Removeailabel: Cookie Policy",
+  "description": "Learn how browser storage relates to signing in and inspecting files.",
+  "h1": "Removeailabel Cookies",
+  "heroText": "This policy covers cookies and similar storage in your browser.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "purpose",
+      "title": "Sign-in storage",
+      "body": "Cookies or similar storage may keep you signed in while you use account features. Your browser can clear that storage, which may sign you out."
+    },
+    {
+      "id": "controls",
+      "title": "Browser settings",
+      "body": "Use your browser’s site settings to review or block storage. See the [privacy policy](/privacy/) for information submitted separately from browser storage."
+    }
+  ]
+}

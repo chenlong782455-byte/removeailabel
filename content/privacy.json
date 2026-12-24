@@ -1,0 +1,33 @@
+{
+  "title": "Removeailabel: Privacy Policy",
+  "description": "Learn what stays on your device and what you share when you contact Removeailabel or purchase a plan.",
+  "h1": "Removeailabel Privacy",
+  "heroText": "This policy distinguishes the file you inspect from information you choose to share with the site.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "files",
+      "title": "Files you inspect",
+      "body": "The [free metadata check](/) reads your file in your browser without uploading it. Avoid pasting private metadata into a support message."
+    },
+    {
+      "id": "shared-data",
+      "title": "Information you share",
+      "body": "We use the contact details and message you provide to respond to your request. Account and transaction information is used to manage subscriptions and resolve billing questions."
+    },
+    {
+      "id": "rights",
+      "title": "Privacy requests",
+      "body": "Use the [privacy request form](/contact/) to ask about access, correction or deletion. See the [cookie policy](/cookies/) for browser storage."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Removeailabel Privacy",
+    "author": {
+      "@type": "Organization",
+      "name": "Removeailabel"
+    }
+  }
+}

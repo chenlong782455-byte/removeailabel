@@ -1,0 +1,33 @@
+{
+  "title": "Removeailabel: About the Metadata Check",
+  "description": "Meet the independent site behind Removeailabel and learn how its read-only checks work.",
+  "h1": "About Removeailabel",
+  "heroText": "Removeailabel is for creators and reviewers who need to understand what an export says about its origin before sharing it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "How checks work",
+      "body": "Local processing reads each supported file format in your browser and reports readable Content Credentials (C2PA), selected fields such as EXIF and PNG text chunks, and gaps in coverage. Start with the [free photo and video check](/)."
+    },
+    {
+      "id": "scope",
+      "title": "What stays separate",
+      "body": "The check leaves the export unchanged. It does not look for SynthID watermarks or remove labels already displayed on a platform."
+    },
+    {
+      "id": "owner",
+      "title": "Who runs it",
+      "body": "An independent site run by its owner, not affiliated with the brands named here. Use the [contact form](/contact/) to flag a result that needs a closer look."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "About Removeailabel",
+    "author": {
+      "@type": "Organization",
+      "name": "Removeailabel"
+    }
+  }
+}

@@ -1,0 +1,845 @@
+{
+  "title": "Removeailabel — Check AI Metadata Before You Post",
+  "description": "Inspect image and video exports locally for embedded AI provenance and see what the report could not check.",
+  "brandName": "Removeailabel",
+  "domain": "removeailabel.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Removeailabel: Free AI Metadata Check for Photos and Video",
+    "description": "Removeailabel offers a free check for embedded AI provenance in photo and video exports, with guidance on where to verify platform labels. No uploads.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "AI Metadata Check",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "6a567d483bb89b3c8293f8e7a9fdff46bccb3a09d04451de6c108f86324cb118",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:867f747048966f06381e78a06be84785af313d39c06a2754afd194e31d6083db",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "Removeailabel: About the Metadata Check",
+    "description": "Meet the independent site behind Removeailabel and learn how its read-only checks work.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "505bf1a3272fcd326479ab93d3c9bb8e0ef17403b9cb3b67e1d09bdbc3f498a6",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:65dd977cc5e5e0316361062130f9014b665e018c88d8c122b1dcd38a831c285c",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Removeailabel: Privacy Policy",
+    "description": "Learn what stays on your device and what you share when you contact Removeailabel or purchase a plan.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "174956d059e5c2a621e6eca8e13dfc525df9f024c97b3ca10ff78f9d33a499c4",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:10e8ead2f41bd2b4a91e9ea8163743309506b5cf162824a5de7874db87e5429a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Removeailabel: Contact",
+    "description": "Contact Removeailabel about metadata results, feature requests, billing or privacy.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Removeailabel: Contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "cf739b232ad95e12abd73fac89455fbff89717df484de4642e2982118a693239",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:b16e1f0372c99cadef43b89edea461cc70fd8e54866a132505e13abd1f07c42e",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Removeailabel: Pricing",
+    "description": "Compare Removeailabel plans for sharing file-check findings with clients or teammates.",
+    "index": false,
+    "canonical": "/pricing/",
+    "navLabel": "Removeailabel: Pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "318b9e0c22738f9f5e6eee738bf2448d858d2256d595beeefd5111a4fd5e5686",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:bc646114656291f97cd1bc0537ffa98a2efcf28fd7f4763cd0a061adcf258591",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Removeailabel: Terms of Use",
+    "description": "Read the terms for inspecting files and using a Removeailabel subscription.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Removeailabel: Terms of Use",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "83e439f4e7708fd6b9af043d7f382ca3043435a091ad794d42cd7cd2e1ca2744",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d20e97997e5d2b327db9a686e066bedd85520a8325fa97a920a9020208d7c2ee",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Removeailabel: Cookie Policy",
+    "description": "Learn how browser storage relates to signing in and inspecting files.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Removeailabel: Cookie Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "702d2bf2c0a2d33d9f240d3d699edd7847ed5a39e4dcc20270f6559f936054cc",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:11883f71754b60794c612c10541b07055121a490d0c769fe2bd1c771548fb8c7",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Removeailabel: Refund Policy",
+    "description": "Find out how to ask for a refund or stop a future subscription renewal.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Removeailabel: Refund Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "4c2d98a07a3e5f02f2948d49ebda2ec0e4d1a97673a06366daeb7b98f4a7b583",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d6f628236f0b55b618b7cf646f7cb78ce438fab7034a2fd6c8c4d23a5033164d",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  }
+],
+  "nav": [
+  {
+    "label": "AI Metadata Check",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#79e6dd",
+  "surface": "#edfffc",
+  "text": "#062e36",
+  "accent": "#003e4d",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "radiusFamily": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [],
+  "typeScale": 1.3,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#79e6dd",
+    "surface": "#edfffc",
+    "text": "#062e36",
+    "accent": "#003e4d",
+    "secondary": "#28656b",
+    "gradient": {
+      "angle": 180,
+      "from": "#6ad2cc",
+      "to": "#55b4b2"
+    },
+    "font": "'Public Sans', sans-serif",
+    "headingFont": "'Chivo', sans-serif"
+  },
+  "variantDefaults": {
+    "tool": "",
+    "button": "",
+    "upload": "",
+    "input": "",
+    "select": "",
+    "slider": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.95,
+      "group": 1.05,
+      "section": 1
+    },
+    "headingTracking": "-0.03em",
+    "textureOpacity": 0
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "What travelled with your export?",
+    "lede": "Read the source fields saved in your file and see which questions only the publishing platform can answer."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "双层取景角的单文件检查区",
+            "capability": "inspect"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "source": "coverage"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "prose",
+            "source": "report-meaning",
+            "span": 6
+          },
+          {
+            "type": "steps",
+            "source": "where-to-check",
+            "span": 6
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "source": "prepare-export"
+      },
+      {
+        "type": "prose",
+        "source": "file-examples"
+      },
+      {
+        "type": "table",
+        "source": "compare-tools",
+        "mobilePresentation": "cards"
+      },
+      {
+        "type": "prose",
+        "source": "different-signals"
+      },
+      {
+        "type": "prose",
+        "source": "review-notes"
+      },
+      {
+        "type": "cards",
+        "source": "handoff-plans"
+      },
+      {
+        "type": "prose",
+        "source": "independence"
+      },
+      {
+        "type": "faq"
+      },
+      {
+        "type": "actions",
+        "source": "check-again"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "method"
+        },
+        {
+          "type": "media",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "owner"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "compare"
+        },
+        {
+          "type": "prose",
+          "source": "trust"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "真实联系表单 data-shipsite-contact 与发送状态",
+          "source": "message"
+        },
+        {
+          "type": "prose",
+          "source": "platform"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "files"
+        },
+        {
+          "type": "prose",
+          "source": "shared-data"
+        },
+        {
+          "type": "prose",
+          "source": "rights"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "use"
+        },
+        {
+          "type": "prose",
+          "source": "billing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "purpose"
+        },
+        {
+          "type": "prose",
+          "source": "controls"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "request"
+        },
+        {
+          "type": "prose",
+          "source": "delivery"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "双层取景角的单文件检查区",
+              "capability": "inspect"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "source": "coverage"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "prose",
+              "source": "report-meaning",
+              "span": 6
+            },
+            {
+              "type": "steps",
+              "source": "where-to-check",
+              "span": 6
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "source": "prepare-export"
+        },
+        {
+          "type": "prose",
+          "source": "file-examples"
+        },
+        {
+          "type": "table",
+          "source": "compare-tools",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "prose",
+          "source": "different-signals"
+        },
+        {
+          "type": "prose",
+          "source": "review-notes"
+        },
+        {
+          "type": "cards",
+          "source": "handoff-plans"
+        },
+        {
+          "type": "prose",
+          "source": "independence"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "check-again"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "inspect",
+    "title": "AI Metadata Check",
+    "jtbd": "Read a local JPEG, PNG, WebP, MP4 or common MOV and report embedded Content Credentials, supported metadata values, coverage gaps and where to verify a platform label without modifying the file.",
+    "inputs": [
+      {
+        "id": "file",
+        "kind": "file",
+        "label": "Choose file",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "File report",
+      "description": "Identify the actual container from bytes. Show embedded Content Credentials, verification state, XMP, EXIF, IPTC, PNG text and video container fields with original values, interpretation and explicit"
+    },
+    "acceptance": [
+      {
+        "id": "png",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "PNG"
+          },
+          {
+            "kind": "contains",
+            "value": "Content Credentials"
+          },
+          {
+            "kind": "contains",
+            "value": "Not found"
+          }
+        ],
+        "files": {
+          "file": {
+            "name": "export.png",
+            "mimeType": "image/png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII="
+          }
+        }
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Your file stays in this browser and is never modified."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Read a local JPEG, PNG, WebP, MP4 or common MOV and report embedded Content Credentials, supported metadata values, coverage gaps and where to verify a platform label without modifying the file."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "9c30a753cd7fb77808958e0dc8f22f3178d2cf4a51dad71664bb3d9a6dda02c4",
+  "assetPlan": [
+  {
+    "path": "/images/entities/dot-com.svg",
+    "subject": "Removeailabel.com",
+    "purpose": "",
+    "alt": "Removeailabel.com",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "dot-com",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/dot-io.svg",
+    "subject": "Removeailabel.io",
+    "purpose": "",
+    "alt": "Removeailabel.io",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "dot-io",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/dot-work.svg",
+    "subject": "Removeailabel.work",
+    "purpose": "",
+    "alt": "Removeailabel.work",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "dot-work",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/report-allowance.svg",
+    "subject": "Report allowance",
+    "purpose": "",
+    "alt": "Report allowance",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Report allowance",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#79e6dd;--surface:#edfffc;--surface-alt:#bff5ed;--accent:#003e4d;--text:#062e36;--on-accent:#ffffff;--line:#28656b;--radius:18px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;line-height:1.55}h1,h2,h3{font-family:'Chivo',sans-serif;font-weight:700;text-wrap:balance}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-drop{border:2px dashed var(--line);background:var(--surface-alt);border-radius:10px}.ss-drop:hover,.ss-drop.drag-over{background:#95ede3;border:2px solid var(--accent)}.ss-primary,.ss-secondary{border-radius:10px;background:var(--accent);color:white;font-weight:700}.ss-secondary{background:transparent;border:2px solid var(--accent);color:var(--accent)}button:hover{background:#002f39;color:white}button:active{background:#001e27;color:white;transform:translateY(2px)}button:disabled,[aria-disabled=true]{background:#afd1d2;color:#29484c}:focus-visible{outline:3px solid #062e36;outline-offset:4px}a{color:inherit;text-underline-offset:.2em}a:hover{color:#004955}td{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "inspect"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Chivo:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "File check",
+    "links": [
+      {
+        "label": "AI Metadata Check",
+        "href": "/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "An independent site run by its owner, not affiliated with the brands named here."
+}

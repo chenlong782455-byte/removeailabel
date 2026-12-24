@@ -1,0 +1,354 @@
+{
+  "title": "Removeailabel: Free AI Metadata Check for Photos and Video",
+  "description": "Removeailabel offers a free check for embedded AI provenance in photo and video exports, with guidance on where to verify platform labels. No uploads.",
+  "h1": "Removeailabel: AI Metadata Check",
+  "heroText": "Removeailabel gives you a free, read-only report on one image or video at a time. Your browser reads the export without uploading or changing it. No account is needed for the check.",
+  "ctas": [
+    {
+      "label": "Check my file",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See how the check works",
+      "href": "/about/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "coverage",
+      "title": "What the check covers",
+      "body": "Use a JPEG, PNG, WebP, MP4 or common MOV. The report describes the records the check can read in that file format.",
+      "items": [
+        {
+          "title": "Content Credentials",
+          "body": "The [C2PA standard](https://c2pa.org/) defines a way to record a file’s origin and edits. An embedded credential may carry history from the tools that produced the export."
+        },
+        {
+          "title": "XMP and IPTC",
+          "body": "These are ways to store descriptive metadata. A supported digital source type value can describe how an image was made; a caption or copyright field serves a different purpose."
+        },
+        {
+          "title": "Video metadata",
+          "body": "A video container holds information alongside picture and sound. Container records describe the export separately from any text or graphic visible in the frames."
+        },
+        {
+          "title": "Coverage gaps",
+          "body": "The report marks gaps in what it can read. The filename extension names a format, but it does not tell you which internal records an exporter used."
+        }
+      ]
+    },
+    {
+      "id": "report-meaning",
+      "title": "Read the result",
+      "body": "Start with the status beside the finding you care about. A value the report could not read deserves different treatment from a value it looked for and did not find.",
+      "items": [
+        {
+          "title": "Found",
+          "body": "Read the value in context. If a supported field names an editing application, that is a record about software, not a description of every action taken in that application."
+        },
+        {
+          "title": "Checked, not found",
+          "body": "Use this result for the specific record and location covered. It does not establish that the same information was never present in an earlier source or export."
+        },
+        {
+          "title": "Not checked",
+          "body": "Leave the question open. For example, if a record is outside the reader’s coverage, do not put a tick beside that record in a client’s delivery checklist."
+        },
+        {
+          "title": "Mixed results",
+          "body": "Treat findings separately. If a readable field has a value and another record could not be examined, you can quote the first without drawing a conclusion about the second."
+        }
+      ]
+    },
+    {
+      "id": "where-to-check",
+      "title": "Verify the platform label",
+      "body": "Instagram’s AI Info is a post label. [Meta’s explanation](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) describes labeling based on industry signals or disclosure by the person posting.",
+      "steps": [
+        {
+          "title": "Before you publish",
+          "body": "Open the destination platform’s current disclosure guidance. Use its instructions to decide whether to disclose AI use based on what you actually made or edited."
+        },
+        {
+          "title": "If the post is live",
+          "body": "Open the published post on that platform and read any label or accompanying explanation there. This is the place to confirm what the platform is displaying."
+        },
+        {
+          "title": "If you need clarification",
+          "body": "Keep the post link and note the exact wording you saw. Use the platform’s help or feedback route with those details rather than asking a file checker to interpret an account state."
+        }
+      ]
+    },
+    {
+      "id": "prepare-export",
+      "title": "Check the final export",
+      "body": "Check the deliverable that will actually reach the publisher. An editor project, a review preview and a delivery file can have different export histories.",
+      "steps": [
+        {
+          "title": "Locate the delivery copy",
+          "body": "Use the file in your delivery folder rather than an attachment preview or a cloud placeholder. If a colleague exported it, ask which version they delivered."
+        },
+        {
+          "title": "Keep your source separate",
+          "body": "Keep the original file from the camera or editor in your project folder. Give the publish copy a versioned name so you can tie your notes to the right deliverable."
+        },
+        {
+          "title": "Record the revision",
+          "body": "For example, write ‘cover-v03.webp, client review’ rather than ‘cover image’. If the team swaps in a new export, repeat the check for that revision before signing it off."
+        },
+        {
+          "title": "Pair notes with the correct asset",
+          "body": "Keep the file name next to any report values you copy into a handoff. A short clip and its separately exported cover can look like one item in a publishing calendar, but they are separate deliverables."
+        }
+      ]
+    },
+    {
+      "id": "file-examples",
+      "title": "Compare two exports",
+      "body": "Use these examples to decide what the report can contribute to a delivery decision. They are illustrations, not results from your file.",
+      "items": [
+        {
+          "title": "A retouched photo",
+          "body": "A photographer replaces a distracting object and exports a cover image. If the report shows a credential, compare its recorded history with the actual work before describing the retouch to the client."
+        },
+        {
+          "title": "A title-heavy clip",
+          "body": "An editor exports a promo clip with an on-screen caption about AI. That caption is part of the video itself; use a visual review to check that its wording and timing match the brief."
+        },
+        {
+          "title": "A graphic from a teammate",
+          "body": "A designer receives a graphic with a source type value but no project notes. Ask the teammate which part of the graphic the value describes before wording an attribution for the whole piece."
+        },
+        {
+          "title": "An export with prompt text",
+          "body": "Some tools save prompts or workflows in PNG text chunks. If you encounter that material in a file analysis, treat it as production context rather than assuming every term in the prompt appears in the image."
+        },
+        {
+          "title": "A file sent through chat",
+          "body": "When reviewing an attachment, ask whether it was sent as a file or as a chat image. If you cannot match it to the deliverable, keep your findings separate from your approval notes."
+        }
+      ]
+    },
+    {
+      "id": "compare-tools",
+      "title": "Compare publishing workflows",
+      "body": "Choose by the output you need: a report on your export, a new copy with metadata removed, or an edited image. The providers describe these workflows on their own sites, as of 24 December 2026.",
+      "table": {
+        "caption": "Photo and video tools",
+        "columns": [
+          "Site",
+          "Job and workflow",
+          "Media and free limits",
+          "File transfer"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Removeailabel.com",
+              "Separate read-only photo checker and cleaners that produce new copies.",
+              "Free photo checks: 15 MB per file; the checker gives conflicting batch instructions. Photo cleaning: 30 files, 15 MB each. MP4/MOV cleaning: 5 files, 25 MB each.",
+              "The site says photo checks and cleaning run in the browser."
+            ],
+            "status": "working",
+            "recordKey": "dot-com",
+            "evidenceRefs": [
+              "ev_319",
+              "ev_225",
+              "ev_229"
+            ],
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://removeailabel.com/ai-metadata-checker"
+          },
+          {
+            "cells": [
+              "Removeailabel.io",
+              "Read photo source fields and saved workflows, or make a new copy with Quick Clean. The site also advertises watermark processing.",
+              "Free still-image checks: 30 files, 50 MB each; JPG, PNG and WebP up to 40 MP, with AVIF and HEIC also listed. MP4, MOV and M4V credential cleaning: 5 files, 50 MB each.",
+              "The site says the photo checker and Quick Clean run locally."
+            ],
+            "status": "working",
+            "recordKey": "dot-io",
+            "evidenceRefs": [
+              "ev_318",
+              "ev_209",
+              "ev_287",
+              "ev_226"
+            ],
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://removeailabel.io/ai-metadata-checker"
+          },
+          {
+            "cells": [
+              "Removeailabel.work",
+              "Inspect containers, choose what to keep, then verify and download a new copy. Separate paid image repair works on a selected area.",
+              "JPG, PNG, WebP, HEIC, AVIF, MP4 and MOV for free metadata work: up to 50 files, 100 MB each and 250 MB total.",
+              "The site says metadata work stays in the browser; paid repair uploads the image and selection."
+            ],
+            "status": "working",
+            "recordKey": "dot-work",
+            "evidenceRefs": [
+              "ev_316",
+              "ev_320"
+            ],
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://removeailabel.work/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-24"
+      }
+    },
+    {
+      "id": "different-signals",
+      "title": "Separate the signals",
+      "body": "Use the right kind of evidence for each question. It is easy to confuse an app’s export record, something drawn in the frame and an account’s publishing status when all three are called an AI label.",
+      "items": [
+        {
+          "title": "A mark in the image",
+          "body": "A visible badge, credit or logo is part of the picture you see. Inspect the actual image when a design brief asks whether the final asset contains a visible mark."
+        },
+        {
+          "title": "An invisible watermark",
+          "body": "SynthID is a watermark embedded in media content, distinct from a record stored alongside it. This check does not look for patterns in the pixels or audio."
+        },
+        {
+          "title": "Location fields",
+          "body": "EXIF can hold details such as capture time and GPS position. Those values matter for privacy decisions; on their own they do not explain how AI was used in the work."
+        },
+        {
+          "title": "Records held elsewhere",
+          "body": "A publisher may have details in a project or publishing workflow that are not embedded in the export. If the review asks for that information, ask whoever owns those records."
+        }
+      ]
+    },
+    {
+      "id": "review-notes",
+      "title": "Write a useful handoff",
+      "body": "When you pass a finding to a teammate, quote what you read and give them a specific next action. Keep the report wording distinct from your own interpretation.",
+      "steps": [
+        {
+          "title": "Start with the review question",
+          "body": "For a product photo, the brief might ask whether an editor’s export contains a source declaration. Write that question down so the reviewer does not mistake it for a request to investigate the entire photograph."
+        },
+        {
+          "title": "Keep the exact wording",
+          "body": "Copy the field name and value if they are relevant to the question. Preserve the distinction between the tool name recorded in the file and the name your team uses for the workflow."
+        },
+        {
+          "title": "Give uncertainty an owner",
+          "body": "If you need a description of the edits, direct the question to the colleague who made them. If you need permission to disclose details to a client, ask the person responsible for the delivery."
+        },
+        {
+          "title": "Avoid sending unrelated values",
+          "body": "Quote only what the recipient needs. A reviewer deciding how to credit an editor does not also need an unrelated prompt, location or internal path that might appear in an export."
+        }
+      ]
+    },
+    {
+      "id": "handoff-plans",
+      "title": "Plans for client handoffs",
+      "body": "Choose a paid plan when you need a shareable summary of the check to send to someone else. Each plan checks 1 file per check.",
+      "items": [
+        {
+          "title": "Creator",
+          "body": "$9 a month with 30 handoff reports per month. $1 for the first month for new customers, then $9/month."
+        },
+        {
+          "title": "Creator (yearly)",
+          "body": "$90 a year with 30 handoff reports per month."
+        },
+        {
+          "title": "Studio",
+          "body": "$19.90 a month with 150 handoff reports per month."
+        },
+        {
+          "title": "Studio (yearly)",
+          "body": "$199 a year with 150 handoff reports per month."
+        }
+      ]
+    },
+    {
+      "id": "independence",
+      "title": "Who runs this check",
+      "body": "An independent site run by its owner, not affiliated with the brands named here. See [how the site handles data](/privacy/) or [how the file check works](/about/)."
+    },
+    {
+      "id": "check-again",
+      "title": "Check your export",
+      "body": "Check my file"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does a credential tell me who owns the copyright?",
+      "answer": "No. A credential describes a recorded history. Check your licence, commission agreement or contributor paperwork for ownership and permission to use the work."
+    },
+    {
+      "question": "Can I use a screenshot of an image as the file to inspect?",
+      "answer": "Only if the screenshot is the actual deliverable you want to inspect. A screenshot is a new file; even an identical-looking picture does not make it the same export."
+    },
+    {
+      "question": "Does a reported timestamp tell me when the picture was taken?",
+      "answer": "Not necessarily. Read the name of the field: a capture date, a modification date and an export date describe different events."
+    },
+    {
+      "question": "Can a filename prove that a clip came from a particular tool?",
+      "answer": "No. Filenames can be assigned or changed outside the editor. If the source matters for a commercial release, keep the export and ask for the corresponding project or production record."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Removeailabel",
+        "url": "https://site.example/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does a credential tell me who owns the copyright?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A credential describes a recorded history. Check your licence, commission agreement or contributor paperwork for ownership and permission to use the work."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a screenshot of an image as the file to inspect?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only if the screenshot is the actual deliverable you want to inspect. A screenshot is a new file; even an identical-looking picture does not make it the same export."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a reported timestamp tell me when the picture was taken?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. Read the name of the field: a capture date, a modification date and an export date describe different events."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a filename prove that a clip came from a particular tool?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Filenames can be assigned or changed outside the editor. If the source matters for a commercial release, keep the export and ask for the corresponding project or production record."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
