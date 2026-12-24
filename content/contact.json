@@ -8,30 +8,30 @@
     {
       "id": "message",
       "title": "What to include",
-      "body": "Give us enough context to understand your request without seeing your original media.",
+      "body": "Describe the step where you got stuck. We can usually start with the file type rather than the file itself.",
       "items": [
         {
           "title": "Unexpected result",
-          "body": "Include the file type, browser, field reported and what you expected to see."
+          "body": "Name the browser, format and field from the [metadata check](/#tool). What did you expect instead?"
         },
         {
           "title": "Feature request",
-          "body": "Describe the export you work with and the review step you cannot complete."
+          "body": "Tell us which editor produced the export and what you need to confirm before publishing."
         },
         {
           "title": "Billing",
-          "body": "Include the purchase date and receipt reference."
+          "body": "For a past charge, give the receipt reference and purchase date."
         },
         {
           "title": "Privacy",
-          "body": "Describe the information your request concerns. See the [privacy policy](/privacy/)."
+          "body": "Identify the information your request concerns. See the [privacy policy](/privacy/)."
         }
       ]
     },
     {
       "id": "platform",
       "title": "Labels on published posts",
-      "body": "For a label dispute on a published post, contact the platform that displays it. We cannot change posts or decide appeals."
+      "body": "To dispute a label, use the help or appeal option on the platform showing it. We have no access to your posts or account."
     }
   ]
 }

@@ -7,18 +7,18 @@
   "sections": [
     {
       "id": "method",
-      "title": "How checks work",
-      "body": "Local processing reads each supported file format in your browser and reports readable Content Credentials (C2PA), selected fields such as EXIF and PNG text chunks, and gaps in coverage. Start with the [free photo and video check](/)."
+      "title": "Inside an export",
+      "body": "Open the [photo and video check](/#tool) and choose one export. Your browser reads the file structure, looks for embedded Content Credentials and lists supported fields such as EXIF and PNG text. The report flags records it could not inspect."
     },
     {
       "id": "scope",
-      "title": "What stays separate",
-      "body": "The check leaves the export unchanged. It does not look for SynthID watermarks or remove labels already displayed on a platform."
+      "title": "Where the check stops",
+      "body": "The reader leaves your file intact. It cannot detect a SynthID watermark in the picture or change a label on a published post."
     },
     {
       "id": "owner",
       "title": "Who runs it",
-      "body": "An independent site run by its owner, not affiliated with the brands named here. Use the [contact form](/contact/) to flag a result that needs a closer look."
+      "body": "Removeailabel is independent and run by its owner, with no affiliation to the brands mentioned here. If a field looks wrong, [tell us which one](/contact/) without sending the file."
     }
   ],
   "schema": {

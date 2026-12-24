@@ -19,122 +19,122 @@
     {
       "id": "coverage",
       "title": "What the check covers",
-      "body": "Use a JPEG, PNG, WebP, MP4 or common MOV. The report describes the records the check can read in that file format.",
+      "body": "Choose the JPEG, PNG, WebP, MP4 or common MOV you intend to publish. The browser reads one file at a time and leaves the original untouched. The report describes records in that particular copy, not the history of every edit.",
       "items": [
         {
           "title": "Content Credentials",
-          "body": "The [C2PA standard](https://c2pa.org/) defines a way to record a file’s origin and edits. An embedded credential may carry history from the tools that produced the export."
+          "body": "A file can carry a C2PA manifest with statements about its origin or edits. Finding a container for that information does not verify a signature, establish who signed it or confirm that the statements are true."
         },
         {
           "title": "XMP and IPTC",
-          "body": "These are ways to store descriptive metadata. A supported digital source type value can describe how an image was made; a caption or copyright field serves a different purpose."
+          "body": "An export may carry an editor name, an author credit or a source description. Read the field name alongside its value. A program listed as the last writer may have done nothing more than resize the image."
         },
         {
           "title": "Video metadata",
-          "body": "A video container holds information alongside picture and sound. Container records describe the export separately from any text or graphic visible in the frames."
+          "body": "An MP4 or MOV can describe the software that packaged the clip. That record applies to the exported video. It cannot tell you how a background, an individual shot or a voice track was made."
         },
         {
-          "title": "Coverage gaps",
-          "body": "The report marks gaps in what it can read. The filename extension names a format, but it does not tell you which internal records an exporter used."
+          "title": "Gaps in coverage",
+          "body": "Some applications save information in private fields or companion files. The check cannot read a sidecar sitting next to your photo, and it cannot retrieve a project history from your editor."
         }
       ]
     },
     {
       "id": "report-meaning",
-      "title": "Read the result",
-      "body": "Start with the status beside the finding you care about. A value the report could not read deserves different treatment from a value it looked for and did not find.",
+      "title": "How to read the report",
+      "body": "Look for the particular record you need. If a client asks whether the export contains a credential, a software name alone cannot answer their question. The distinction between a missing record and an incomplete check matters here.",
       "items": [
         {
           "title": "Found",
-          "body": "Read the value in context. If a supported field names an editing application, that is a record about software, not a description of every action taken in that application."
+          "body": "A supported record is present. Quote the field and its value together. For example, the Artist field in the sample credits the Apollo 17 crew, NASA. That is a written credit, not independent identification of the photographer."
         },
         {
           "title": "Checked, not found",
-          "body": "Use this result for the specific record and location covered. It does not establish that the same information was never present in an earlier source or export."
+          "body": "The reader looked in the supported locations and did not find that record. An earlier copy might have contained it. Some export settings leave metadata out, even when they preserve the appearance of the image."
         },
         {
           "title": "Not checked",
-          "body": "Leave the question open. For example, if a record is outside the reader’s coverage, do not put a tick beside that record in a client’s delivery checklist."
+          "body": "The reader could not establish whether the information was there. Leave the question open. If the record matters to publication, ask for the source file or inspect it in the application that wrote it."
         },
         {
           "title": "Mixed results",
-          "body": "Treat findings separately. If a readable field has a value and another record could not be examined, you can quote the first without drawing a conclusion about the second."
+          "body": "You may see a readable software field and a gap elsewhere in the same file. Keep both observations in your notes. Neither finding turns the report into a yes or no verdict on AI use."
         }
       ]
     },
     {
       "id": "where-to-check",
-      "title": "Verify the platform label",
-      "body": "Instagram’s AI Info is a post label. [Meta’s explanation](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) describes labeling based on industry signals or disclosure by the person posting.",
+      "title": "Why Instagram shows AI Info",
+      "body": "Instagram attaches AI Info to a post. [Meta explains](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) that industry signals and a disclosure from the person posting can both inform labeling. Checking a local copy cannot reproduce the platform’s decision or remove a label from a published post.",
       "steps": [
         {
-          "title": "Before you publish",
-          "body": "Open the destination platform’s current disclosure guidance. Use its instructions to decide whether to disclose AI use based on what you actually made or edited."
+          "title": "Before publishing",
+          "body": "Review the disclosure options in the app against the edits you actually made. If another person supplied the work, ask which parts they generated or changed before you answer on their behalf."
         },
         {
-          "title": "If the post is live",
-          "body": "Open the published post on that platform and read any label or accompanying explanation there. This is the place to confirm what the platform is displaying."
+          "title": "For a live post",
+          "body": "Open the post in the account that published it. Read the wording under the label and look for any review options there. A screenshot of the feed alone may omit the explanation."
         },
         {
-          "title": "If you need clarification",
-          "body": "Keep the post link and note the exact wording you saw. Use the platform’s help or feedback route with those details rather than asking a file checker to interpret an account state."
+          "title": "When the explanation is unclear",
+          "body": "Save the post link, the date and the exact wording. Use the platform’s support or review process for that account. Describe the work you did rather than guessing which field triggered the label."
         }
       ]
     },
     {
       "id": "prepare-export",
-      "title": "Check the final export",
-      "body": "Check the deliverable that will actually reach the publisher. An editor project, a review preview and a delivery file can have different export histories.",
+      "title": "Check the delivery copy",
+      "body": "A project preview and the file in your delivery folder can look identical while carrying different records. A simple way to avoid reviewing the wrong version is to follow the same path as the recipient.",
       "steps": [
         {
-          "title": "Locate the delivery copy",
-          "body": "Use the file in your delivery folder rather than an attachment preview or a cloud placeholder. If a colleague exported it, ask which version they delivered."
+          "title": "Find the final export",
+          "body": "If a client will receive a file through a shared folder, download that version first. Compare its filename and size with the item you meant to send. Watch for a thumbnail saved instead of the original."
         },
         {
-          "title": "Keep your source separate",
-          "body": "Keep the original file from the camera or editor in your project folder. Give the publish copy a versioned name so you can tie your notes to the right deliverable."
+          "title": "Keep the source separate",
+          "body": "Set aside the camera original or project before exporting. You may need it later to answer a question about the capture date, the person credited or which application introduced a field."
         },
         {
           "title": "Record the revision",
-          "body": "For example, write ‘cover-v03.webp, client review’ rather than ‘cover image’. If the team swaps in a new export, repeat the check for that revision before signing it off."
+          "body": "Give each delivery a short, unique revision name. If you change the crop and export again, inspect the new revision even when the format and pixel dimensions have stayed the same."
         },
         {
-          "title": "Pair notes with the correct asset",
-          "body": "Keep the file name next to any report values you copy into a handoff. A short clip and its separately exported cover can look like one item in a publishing calendar, but they are separate deliverables."
+          "title": "Match notes to assets",
+          "body": "For a campaign with a still and a reel, keep separate notes. A credential carried by the cover image says nothing about the MP4, even if the cover is a frame from that clip."
         }
       ]
     },
     {
       "id": "file-examples",
-      "title": "Compare two exports",
-      "body": "Use these examples to decide what the report can contribute to a delivery decision. They are illustrations, not results from your file.",
+      "title": "Five common export questions",
+      "body": "Each example starts with something a reviewer might notice. The next step depends on what you need to confirm before the file goes out.",
       "items": [
         {
-          "title": "A retouched photo",
-          "body": "A photographer replaces a distracting object and exports a cover image. If the report shows a credential, compare its recorded history with the actual work before describing the retouch to the client."
+          "title": "A retouched portrait names an editor",
+          "body": "A software name can narrow down where to ask about an edit. Ask the retoucher whether they adjusted lighting, replaced a background or generated new detail. The name by itself cannot distinguish those operations."
         },
         {
-          "title": "A title-heavy clip",
-          "body": "An editor exports a promo clip with an on-screen caption about AI. That caption is part of the video itself; use a visual review to check that its wording and timing match the brief."
+          "title": "A clip has generated titles",
+          "body": "An encoder name describes how the video was packaged, not how its lettering was drawn. For a question about a specific title, give the editor the time it appears and ask for the title source."
         },
         {
-          "title": "A graphic from a teammate",
-          "body": "A designer receives a graphic with a source type value but no project notes. Ask the teammate which part of the graphic the value describes before wording an attribution for the whole piece."
+          "title": "A graphic has no credit",
+          "body": "A designer may have exported a small WebP for the web without the credit from the working document. Confirm the publication credit with the designer instead of treating an empty field as permission to omit it."
         },
         {
-          "title": "An export with prompt text",
-          "body": "Some tools save prompts or workflows in PNG text chunks. If you encounter that material in a file analysis, treat it as production context rather than assuming every term in the prompt appears in the image."
+          "title": "A PNG contains prompt text",
+          "body": "Text saved by a creation tool can reveal draft instructions, names or client details. Read the surrounding field before drawing conclusions. If the text is confidential, ask for an approved delivery export and check that copy."
         },
         {
-          "title": "A file sent through chat",
-          "body": "When reviewing an attachment, ask whether it was sent as a file or as a chat image. If you cannot match it to the deliverable, keep your findings separate from your approval notes."
+          "title": "A chat attachment looks different",
+          "body": "A messaging app may resize or recompress an image. Ask the sender to share the original as a file, then compare the two reports. If the dimensions differ, note which copy you reviewed."
         }
       ]
     },
     {
       "id": "compare-tools",
-      "title": "Compare publishing workflows",
-      "body": "Choose by the output you need: a report on your export, a new copy with metadata removed, or an edited image. The providers describe these workflows on their own sites, as of 24 December 2026.",
+      "title": "Inspection or a new file?",
+      "body": "Use this check when you want to read a photo or video without changing it. If you need a second file with selected fields removed, look for a cleaner that lets you verify its output. Repairing a visible mark is a separate image edit. Here is how three similar sites describe their workflows and free limits.",
       "table": {
         "caption": "Photo and video tools",
         "columns": [
@@ -201,100 +201,82 @@
     },
     {
       "id": "different-signals",
-      "title": "Separate the signals",
-      "body": "Use the right kind of evidence for each question. It is easy to confuse an app’s export record, something drawn in the frame and an account’s publishing status when all three are called an AI label.",
+      "title": "What metadata cannot show",
+      "body": "People use “AI label” for several different things. To decide where to look, ask whether you can see the mark in the picture itself, only in the app, or only when you read the file’s records.",
       "items": [
         {
-          "title": "A mark in the image",
-          "body": "A visible badge, credit or logo is part of the picture you see. Inspect the actual image when a design brief asks whether the final asset contains a visible mark."
+          "title": "A visible mark",
+          "body": "Open the image outside the posting app. If a logo or caption remains in the same place, it may be part of the pixels. Changing a text field in the file would leave those pixels intact."
         },
         {
           "title": "An invisible watermark",
-          "body": "SynthID is a watermark embedded in media content, distinct from a record stored alongside it. This check does not look for patterns in the pixels or audio."
+          "body": "Some systems embed signals in the image or sound itself. Reading descriptive fields does not test for those signals. Use the issuing service’s verification method if you need to check for a particular watermark."
         },
         {
-          "title": "Location fields",
-          "body": "EXIF can hold details such as capture time and GPS position. Those values matter for privacy decisions; on their own they do not explain how AI was used in the work."
+          "title": "Location privacy",
+          "body": "A report focused on origin and editing is not a complete location audit. Check the sharing settings on your device and review the image for street signs, addresses and other visible clues before publishing."
         },
         {
-          "title": "Records held elsewhere",
-          "body": "A publisher may have details in a project or publishing workflow that are not embedded in the export. If the review asks for that information, ask whoever owns those records."
+          "title": "Records outside the file",
+          "body": "A platform may keep information about an earlier upload, a disclosure or an account action. Only the service can explain its own records. A new export does not update an existing post."
         }
       ]
     },
     {
       "id": "review-notes",
-      "title": "Write a useful handoff",
-      "body": "When you pass a finding to a teammate, quote what you read and give them a specific next action. Keep the report wording distinct from your own interpretation.",
+      "title": "Write a useful review note",
+      "body": "Try a note like this: “Cover revision B, JPEG. The Artist field credits the studio. Please confirm the photographer’s byline before scheduling.” A teammate can tell exactly what you checked and what still needs a decision.",
       "steps": [
         {
-          "title": "Start with the review question",
-          "body": "For a product photo, the brief might ask whether an editor’s export contains a source declaration. Write that question down so the reviewer does not mistake it for a request to investigate the entire photograph."
+          "title": "Name the question",
+          "body": "Say whether the editor needs a credit, an explanation of an editing step or confirmation that a specific field traveled with the delivery. Those questions call for different evidence."
         },
         {
-          "title": "Keep the exact wording",
-          "body": "Copy the field name and value if they are relevant to the question. Preserve the distinction between the tool name recorded in the file and the name your team uses for the workflow."
+          "title": "Quote the record",
+          "body": "Copy the relevant wording accurately, including the field name. If you shorten a long value, mark the omission so the recipient knows they are reading an excerpt rather than the entire record."
         },
         {
-          "title": "Give uncertainty an owner",
-          "body": "If you need a description of the edits, direct the question to the colleague who made them. If you need permission to disclose details to a client, ask the person responsible for the delivery."
+          "title": "Assign the follow-up",
+          "body": "For an unreadable field, identify who can supply the original or check the export settings. If the question concerns publication policy, send it to the person managing the posting account."
         },
         {
-          "title": "Avoid sending unrelated values",
-          "body": "Quote only what the recipient needs. A reviewer deciding how to credit an editor does not also need an unrelated prompt, location or internal path that might appear in an export."
+          "title": "Share only what matters",
+          "body": "Review any excerpt for private names and project details. For a question about a software version, the recipient rarely needs a screenshot of every record in the file."
         }
       ]
     },
     {
       "id": "handoff-plans",
-      "title": "Plans for client handoffs",
-      "body": "Choose a paid plan when you need a shareable summary of the check to send to someone else. Each plan checks 1 file per check.",
-      "items": [
-        {
-          "title": "Creator",
-          "body": "$9 a month with 30 handoff reports per month. $1 for the first month for new customers, then $9/month."
-        },
-        {
-          "title": "Creator (yearly)",
-          "body": "$90 a year with 30 handoff reports per month."
-        },
-        {
-          "title": "Studio",
-          "body": "$19.90 a month with 150 handoff reports per month."
-        },
-        {
-          "title": "Studio (yearly)",
-          "body": "$199 a year with 150 handoff reports per month."
-        }
-      ]
+      "title": "Sharing a summary",
+      "body": "The free check shows the report in your browser. For now, write your own short note if a teammate needs a finding. Shareable summaries are planned, but paid plans are not available to buy. See [pricing](/pricing/) for the proposed options."
     },
     {
       "id": "independence",
-      "title": "Who runs this check",
-      "body": "An independent site run by its owner, not affiliated with the brands named here. See [how the site handles data](/privacy/) or [how the file check works](/about/)."
+      "title": "About this check",
+      "body": "Removeailabel is independent of the platforms, editing apps and other sites mentioned here. Learn [how the check works](/about/) or read [what stays on your device](/privacy/)."
     },
     {
       "id": "check-again",
-      "title": "Check your export",
+      "title": "Review another export",
       "body": "Check my file"
     }
   ],
   "faq": [
     {
-      "question": "Does a credential tell me who owns the copyright?",
-      "answer": "No. A credential describes a recorded history. Check your licence, commission agreement or contributor paperwork for ownership and permission to use the work."
+      "question": "Does a credential prove copyright ownership?",
+      "answer": "No. A credential may include attribution or editing statements. Permission to publish is a separate question. Check the license or ask the rights holder for the terms that apply to your use."
     },
     {
-      "question": "Can I use a screenshot of an image as the file to inspect?",
-      "answer": "Only if the screenshot is the actual deliverable you want to inspect. A screenshot is a new file; even an identical-looking picture does not make it the same export."
+      "question": "Can I check a screenshot?",
+      "answer": "Yes, if it is a supported image format. The report describes the screenshot file your device created, not the original photograph shown on the screen. Use the original to investigate its export history."
     },
     {
-      "question": "Does a reported timestamp tell me when the picture was taken?",
-      "answer": "Not necessarily. Read the name of the field: a capture date, a modification date and an export date describe different events."
+      "question": "Is a timestamp the date the photo was taken?",
+      "answer": "It depends on the field. Capture, modification and export dates can refer to different events. Camera clocks can also be wrong. Check the field name and time zone before using a date in a caption."
     },
     {
-      "question": "Can a filename prove that a clip came from a particular tool?",
-      "answer": "No. Filenames can be assigned or changed outside the editor. If the source matters for a commercial release, keep the export and ask for the corresponding project or production record."
+      "question": "Can the filename identify the tool that made a clip?",
+      "answer": "A filename can suggest where to look, but anyone can rename a file. Ask for the editing project or an export record if the production process matters to your review."
     }
   ],
   "schema": {
