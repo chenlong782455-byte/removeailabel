@@ -8,7 +8,7 @@
     {
       "id": "plans",
       "title": "Free now, handoffs coming soon",
-      "body": "You can inspect files today. Paid plans are not yet available.",
+      "body": "You can inspect files today. Paid plans are not yet available. Yearly billing saves about 17% on regular monthly pricing.",
       "items": [
         {
           "title": "Free",
@@ -16,19 +16,19 @@
         },
         {
           "title": "Creator",
-          "body": "$1 for the first month for new customers, then $9/month. Share up to 30 handoff reports per month. One file per check."
+          "body": "$1 for the first month for new customers, then $9/month. One file per check."
         },
         {
           "title": "Creator (yearly)",
-          "body": "$7.50/month billed $90 yearly. Save 17% on regular monthly pricing. Share 30 handoff reports per month. One file per check."
+          "body": "$7.50/month billed $90 yearly. One file per check."
         },
         {
           "title": "Studio",
-          "body": "$19.90/month for frequent client reviews. Share 150 handoff reports per month. One file per check."
+          "body": "$19.90/month for frequent client reviews. One file per check."
         },
         {
           "title": "Studio (yearly)",
-          "body": "$16.58/month billed $199 yearly. Save 17% on regular monthly pricing. Share 150 handoff reports per month. One file per check."
+          "body": "$16.58/month billed $199 yearly. One file per check."
         }
       ]
     },
@@ -45,9 +45,9 @@
         "rows": [
           {
             "cells": [
-              "Report allowance",
-              "For occasional handoffs",
-              "For frequent handoffs"
+              "Handoff reports per month",
+              "Up to 30",
+              "Up to 150"
             ]
           }
         ]
