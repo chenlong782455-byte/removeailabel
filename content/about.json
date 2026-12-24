@@ -1,19 +1,19 @@
 {
   "title": "Removeailabel: About the Metadata Check",
-  "description": "Meet the independent site behind Removeailabel and learn how its read-only checks work.",
+  "description": "Learn how Removeailabel checks photo and video metadata in your browser, what missing credentials mean and why posted labels cannot be changed here.",
   "h1": "About Removeailabel",
-  "heroText": "Removeailabel is for creators and reviewers who need to understand what an export says about its origin before sharing it.",
+  "heroText": "Before sharing a photo or video, you can check what its metadata says about its origin. Removeailabel reads your export in your browser without uploading or changing it.",
   "ctas": [],
   "sections": [
     {
       "id": "method",
       "title": "Inside an export",
-      "body": "Open the [photo and video check](/#tool) and choose one export. Your browser reads the file structure, looks for embedded Content Credentials and lists supported fields such as EXIF and PNG text. The report flags records it could not inspect."
+      "body": "Open the [photo and video check](/#tool) and choose one export. The report looks for embedded Content Credentials and lists supported fields such as EXIF and PNG text."
     },
     {
       "id": "scope",
-      "title": "Where the check stops",
-      "body": "The reader leaves your file intact. It cannot detect a SynthID watermark in the picture or change a label on a published post."
+      "title": "What if the report finds no credentials?",
+      "body": "An editor can leave metadata out when it saves a copy. Check the original and the export separately. If a record is marked unreadable, its contents are unknown. Neither result proves how the image was made. The check cannot detect a SynthID watermark or change a label on a published post."
     },
     {
       "id": "owner",

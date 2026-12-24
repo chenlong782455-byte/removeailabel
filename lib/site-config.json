@@ -48,8 +48,8 @@
       "path": "/about/",
       "contentKey": "about",
       "title": "Removeailabel: About the Metadata Check",
-      "description": "Meet the independent site behind Removeailabel and learn how its read-only checks work.",
-      "index": false,
+      "description": "Learn how Removeailabel checks photo and video metadata in your browser, what missing credentials mean and why posted labels cannot be changed here.",
+      "index": true,
       "canonical": "/about/",
       "navLabel": "About",
       "role": "about",
@@ -862,6 +862,7 @@
       "google_sign_in"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-KE0M6KFRPY"
   }
