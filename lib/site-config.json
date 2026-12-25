@@ -856,6 +856,7 @@
   ],
   "footerNote": "An independent site run by its owner, not affiliated with the brands named here.",
   "attribution": false,
+  "contactEmail": "hello@removeailabel.fyi",
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -864,6 +865,8 @@
     ]
   },
   "analyticsTags": {
-    "ga4": "G-KE0M6KFRPY"
+    "ga4": "G-KE0M6KFRPY",
+    "clarity": "zyfci2hx4f",
+    "gtm": "GTM-MXFBWQCB"
   }
 }
