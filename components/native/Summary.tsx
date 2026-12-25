@@ -32,5 +32,5 @@ export default function Summary({r,t,status}:{r:Report;t:UiStrings;status:string
    try{document.body.append(link);link.click()}finally{link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),60000)}
   }catch{setFailed(true)}finally{setSaving(false)}
  }
- return <div className="utilities summary-save"><button type="button" disabled={saving} aria-busy={saving} onClick={save}>{saving?t.saving:t.download}</button>{failed&&<p role="alert">{t.downloadError}</p>}</div>
+ return <div className="utilities summary-save"><button type="button" data-shipsite-export="png" disabled={saving} aria-busy={saving} onClick={save}>{saving?t.saving:t.download}</button>{failed&&<p role="alert">{t.downloadError}</p>}</div>
 }

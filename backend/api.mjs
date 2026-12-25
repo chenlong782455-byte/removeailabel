@@ -23,7 +23,7 @@ async function contact(data,db,request){
 async function collect(data,db,request){
  const {name,path}=data;
  if(typeof name!=='string'||!/^[a-z][a-z0-9_]{1,39}$/.test(name)||/^(purchase|refund|checkout_started|checkout_completed)$/.test(name)||typeof path!=='string'||!/^\/[a-z0-9\-/]{0,180}$/.test(path))return fail(400,'invalid_request');
- const props={};
+ const props=name==='page_view'&&data.props?.entrance===true?{entrance:true}:{};
  for(const [key,value] of Object.entries(data.props||{})){
  if(!/^(site_version_id|probe|retry|operation|capability|tool|tool_id|reason|error|code|stage|where|source|result|moment|offer|plan|variant|experiment|utm_source|utm_medium|utm_campaign|utm_content|referrer_host|device|duration_ms|sample_code)$/.test(key))continue;
  if(typeof value==='boolean'||typeof value==='number'||(typeof value==='string'&&value.length<=120&&!/[?@#]/.test(value)))props[key]=value;
