@@ -56,7 +56,11 @@ export default function Inspector({t}:{t:UiStrings}){
  {busy&&<progress max={100} value={percent} aria-label={t.wait}/>}
  {!file&&<p className="local">{t.local}</p>}
  <div aria-live="polite" data-tool-output="inspect" data-state={busy?"working":error?"error":report?"success":"idle"}>{report&&<FileReport r={report} t={t}/>}</div>
- {file&&!busy&&<div className="utilities"><button type="button" onClick={()=>pick()}>{sample?t.undo:t.clear}</button>{report&&!sample&&<a href="/contact/">{t.feedback}</a>}</div>}
+ {file&&!busy&&(report&&!sample?
+ <details className="options"><summary>{t.moreOptions}</summary>
+ <div className="utilities"><button type="button" onClick={()=>pick()}>{t.clear}</button><a href="/contact/">{t.feedback}</a></div>
+ </details>:
+ <div className="utilities"><button type="button" onClick={()=>pick()}>{sample?t.undo:t.clear}</button></div>)}
  </ToolFrame>
  <figure data-shipsite-sample="true" className="sample"><img width="100" height="100" src="/earth-thumb.webp" alt={t.earth}/><figcaption className="ss-stack">{sample?<strong>{t.exampleTitle}</strong>:<details><summary>{t.exampleTitle}</summary><p>{t.exampleOutput}</p></details>}<p data-shipsite-example-credit="true"><a href="https://commons.wikimedia.org/wiki/File:The_Blue_Marble_(remastered).jpg">{t.earthTitle}</a> {t.earthCredit}</p>{!file&&<button type="button" data-shipsite-example="true" disabled={loading} aria-busy={loading} onClick={example}>{loading?t.wait:t.exampleAction}</button>}{!file&&failed&&<p role="alert">{t.earthLoadError}</p>}</figcaption></figure></form>
 }
