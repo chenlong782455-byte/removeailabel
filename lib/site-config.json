@@ -867,6 +867,10 @@
   "analyticsTags": {
     "ga4": "G-KE0M6KFRPY",
     "clarity": "zyfci2hx4f",
-    "gtm": "GTM-MXFBWQCB"
+    "gtm": "GTM-MXFBWQCB",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "removeailabel.fyi"
+    }
   }
 }
